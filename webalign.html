@@ -500,7 +500,7 @@ and open the template in the editor.
                             ctx.fillRect(image.fsx - strippos - 5, 0, image.fsw + 10, 128);
                             ctx.fillStyle = "black";
                         }
-                        if (image.anchored && !image.wadone) {
+                        if (image.anchored && !image.wadone && !args.embedded) {
                             ctx.fillStyle = "hotpink";
                             ctx.fillRect(image.fsx - strippos - 5, 0, image.fsw + 10, 128);
                             ctx.fillStyle = "black";
